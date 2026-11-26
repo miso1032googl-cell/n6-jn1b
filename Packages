@@ -3,30 +3,30 @@ Name: niconico6 新しい絵文字
 Description: Adds newer emoji (Twemoji, CC-BY 4.0) to the iOS 6 emoji font on this device. Uninstall restores the original font.
 Maintainer: niconico6
 Author: niconico6
-Depiction: http://n6.misonosaba.net/depiction/jp.niconico6.emoji.html
+Depiction: http://repo.misonosaba.net/depiction/jp.niconico6.emoji.html
 Section: Tweaks
 Architecture: iphoneos-arm
-Version: 1.0.0
+Version: 1.0.1
 Installed-Size: 11548
-Filename: debs/jp.niconico6.emoji_1.0.0_iphoneos-arm.deb
-Size: 5678778
-MD5sum: 0e187ad047a3ce7f0fa26a72991f687c
-SHA1: 1458262bbeba6bb29ed33df481705a449580f7e2
-SHA256: 91c4a72660ea38211bcaa64480466884ce5cf0440c8147b353bf45a399eebf15
+Filename: debs/jp.niconico6.emoji_1.0.1_iphoneos-arm.deb
+Size: 5678790
+MD5sum: a897aa2785bd2eb6338a416c550daf76
+SHA1: 2d1de33066e1a727c4887a0b36b5df43c979c1bb
+SHA256: 7d6fb2111e37014147d2727de714a4e2100cbe6d79fcebfe27ef1d2e47a3235e
 
 Package: jp.niconico6.legacy
 Name: niconico6
 Description: Brings back niconico on iOS 6 with the old niconico app 6.41 (video, live, comments).
-Depiction: http://n6.misonosaba.net/depiction/jp.niconico6.legacy.html
+Depiction: http://repo.misonosaba.net/depiction/jp.niconico6.legacy.html
 Maintainer: niconico6
 Author: niconico6
 Section: Tweaks
 Depends: mobilesubstrate
 Architecture: iphoneos-arm
-Version: 0.5.63
+Version: 0.5.64
 Installed-Size: 4888
-Filename: debs/jp.niconico6.legacy_0.5.63_iphoneos-arm.deb
-Size: 2670024
-MD5sum: 67092412a242d2db480306e06e628f38
-SHA1: 8ad83f31ee17b14f4740d965e0d50340332ed732
-SHA256: 209f9fb6715141cf8a21c9b413ecfbfc430e7adbab26af2eeafdfd9fa09b0ea6
+Filename: debs/jp.niconico6.legacy_0.5.64_iphoneos-arm.deb
+Size: 2670602
+MD5sum: 2a484575cdeac4b212bf38908972f28a
+SHA1: a6ac9f9ada0dda02e5c6ff336b7ab8736797d887
+SHA256: de550753a352ab37a57be45bf8bbae8ea1b4c42825672f0899c54a1d4546a07b
