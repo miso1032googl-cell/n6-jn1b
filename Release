@@ -6,16 +6,16 @@ Codename: ios
 Architectures: iphoneos-arm
 Components: main
 Description: niconico6 (iOS 6 で今のニコニコを見るための tweak)
-Date: Thu, 26 Nov 2026 11:00:03 UTC
+Date: Sat, 12 Dec 2026 10:50:25 UTC
 MD5Sum:
- 7ae84428cc371b806e0f74500d3a5ae1 1213 Packages
- 4163524c79d804240b74ba511389ccce 744 Packages.bz2
- af473210bda2d573b3db719d82f6184a 652 Packages.gz
+ b9860ebbc9db38dc8f0a8483ae74ff23 1213 Packages
+ 077499c00a2fcf24a107907188a2ad9b 745 Packages.bz2
+ 9c14234e82cff354f12955f5ff62d5f5 650 Packages.gz
 SHA1:
- d81d516b3a42a17a7f0bfbc73e2508b1604bac2f 1213 Packages
- d6c55b0ecf8f5c2e4c5104d719c76705fddbdf35 744 Packages.bz2
- 2c3eb697e90674ed57c807ba0f3fb8e5ea0d9f0f 652 Packages.gz
+ 2bd9289eee5abe2608851d6f01e191877e060662 1213 Packages
+ 07f38668b50bb834dc97fd7ccc6f6c87ef0f4fd7 745 Packages.bz2
+ 92e54b7970420e851a740ed4d02ac58f270619dd 650 Packages.gz
 SHA256:
- f9c473a3b2510aabbb1dc6e8af2e823907a95e493f71300bb9a3456318887d26 1213 Packages
- 766fa6ea99a360b366f2dd17e7c419016422e9d517018f24eac2bd50d6984b0e 744 Packages.bz2
- 5ebec212878fff981d43bd0a91f756217b9491fc7f919b0c12da049cdda8f6a3 652 Packages.gz
+ ef4b6deee343b55c7de43276605b6f0c1cb2634444cc223ef6edf98738c404a0 1213 Packages
+ 8312a8e7d961554ff822feae78c8a7ff109698aa4f8d11cfedf5c88065b4d6fa 745 Packages.bz2
+ 126a26d920a2e538e4ce5790762b9af44f83b6fe4e27ddbea5890534e5b978f1 650 Packages.gz
