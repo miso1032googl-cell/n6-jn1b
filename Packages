@@ -23,10 +23,10 @@ Author: niconico6
 Section: Tweaks
 Depends: mobilesubstrate
 Architecture: iphoneos-arm
-Version: 0.5.66
+Version: 0.5.83
 Installed-Size: 4888
-Filename: debs/jp.niconico6.legacy_0.5.66_iphoneos-arm.deb
-Size: 2671324
-MD5sum: 065066e0b9ebf4121d353572201c83bc
-SHA1: bdaa94387b0fff8bb2d8bc0ca4f34e540e0ff92b
-SHA256: 0eb6f36885d0ce3c6fe51577a8f63739006b222e78b74fa57b1012d8bb5d0dc5
+Filename: debs/jp.niconico6.legacy_0.5.83_iphoneos-arm.deb
+Size: 2673238
+MD5sum: e3e9ff44961151c4aee874593e782b80
+SHA1: ef44e4ec05d8e0f0eabd543d3b5d1dc0dd5a0f82
+SHA256: 5e9f48964582a0c1023a1a6ce1e9cfcaf31de86838b841bf640ed3fcf1c11c10
